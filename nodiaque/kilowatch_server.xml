@@ -6,7 +6,7 @@
   <Beta>False</Beta>
   <Date>2026-12-26</Date>
   <Changes>
-  [center][font size=4]Kilowatch Sserver Docker[/font][/center]&#13;
+  [center][font size=4]Kilowatch Server Docker[/font][/center]&#13;
   [b]2026-12-29:[/b] Initial release&#13;
   </Changes>
   <Network>bridge</Network>
@@ -32,7 +32,7 @@ See your car's charging from anywhere, even while the head unit is asleep, and a
   <DonateLink>https://paypal.me/nodiaque</DonateLink>
   <DonateText>If you like my work please consider Donating.</DonateText>
   <Requires/>
-  <Config Name="Data" Target="/data" Default="/mnt/user/appdata/kilowatch" Mode="rw" Description="" Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/kilowatch</Config>
+  <Config Name="Data" Target="/data" Default="/mnt/user/appdata/kilowatch-server" Mode="rw" Description="" Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/kilowatch</Config>
   <Config Name="Port" Target="8080" Default="8080" Mode="tcp" Description="" Type="Port" Display="always" Required="true" Mask="false">8887</Config>
   <Config Name="HTTPS (Reverse Proxy)" Target="KW_SECURE" Default="0" Mode="" Description="0 = disable, 1 = enable. Additionnal configuration required, see Readme" Type="Variable" Display="always" Required="false" Mask="false">0</Config>
 </Container>

@@ -24,7 +24,7 @@ See your car's charging from anywhere, even while the head unit is asleep, and a
   <Category>HomeAutomation:</Category>
   <WebUI>http://[IP]:[PORT:8080]</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/nodiaque/unraid_template/master/nodiaque/kilowatch_server.xml</TemplateURL>
-  <Icon>https://raw.githubusercontent.com/nodiaque/unraid_template/master/nodiaque/images/kilowatch.png</Icon>
+  <Icon>https://raw.githubusercontent.com/nodiaque/unraid_template/master/nodiaque/images/kilowatch-server.png</Icon>
   <ExtraParams>--restart=unless-stopped</ExtraParams>
   <PostArgs/>
   <CPUset/>

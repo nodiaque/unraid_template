@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>kilowatch-server</Name>
+  <Repository>nodiaque/kilowatch_server:latest</Repository>
+  <Registry>https://hub.docker.com/r/nodiaque/kilowatch_server</Registry>
+  <Beta>False</Beta>
+  <Date>2026-12-26</Date>
+  <Changes>
+  [center][font size=4]Kilowatch Sserver Docker[/font][/center]&#13;
+  [b]2026-12-29:[/b] Initial release&#13;
+  </Changes>
+  <Network>bridge</Network>
+  <ExtraNetworks/>
+  <MyIP/>
+  <MyMAC/>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://forums.unraid.net/topic/201764-support-nodiaque-kilowatch-server/</Support>
+  <Project>https://github.com/zpoon/gen5w-kilowatch</Project>
+  <ReadMe>https://github.com/zpoon/gen5w-kilowatch/blob/main/server/README.md</ReadMe>
+  <Overview>A charging dashboard for Hyundai, Kia and Genesis EVs with the Gen5W navigation head unit. See how your car is charging, set it up for each place you charge, and see where your energy goes, right on the car's screen.&#13;
+&#13;
+See your car's charging from anywhere, even while the head unit is asleep, and ask it to stop or resume a charge. You run it yourself on a computer at home: a Raspberry Pi, a NAS, or anything with Docker or Python. It's free, and your data stays on your machine.</Overview>
+  <Category>HomeAutomation:</Category>
+  <WebUI>http://[IP]:[PORT:8080]</WebUI>
+  <TemplateURL>https://raw.githubusercontent.com/nodiaque/unraid_template/master/nodiaque/kilowatch_server.xml</TemplateURL>
+  <Icon>https://raw.githubusercontent.com/nodiaque/unraid_template/master/nodiaque/images/kilowatch.png</Icon>
+  <ExtraParams>--restart=unless-stopped</ExtraParams>
+  <PostArgs/>
+  <CPUset/>
+  <Memory/>
+  <DonateLink>https://paypal.me/nodiaque</DonateLink>
+  <DonateText>If you like my work please consider Donating.</DonateText>
+  <Requires/>
+  <Config Name="Data" Target="/data" Default="/mnt/user/appdata/kilowatch" Mode="rw" Description="" Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/kilowatch</Config>
+  <Config Name="Port" Target="8080" Default="8080" Mode="tcp" Description="" Type="Port" Display="always" Required="true" Mask="false">8887</Config>
+  <Config Name="HTTPS (Reverse Proxy)" Target="KW_SECURE" Default="0" Mode="" Description="0 = disable, 1 = enable. Additionnal configuration required, see Readme" Type="Variable" Display="always" Required="false" Mask="false">0</Config>
+</Container>
